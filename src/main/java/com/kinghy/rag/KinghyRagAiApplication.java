@@ -10,6 +10,7 @@ public class KinghyRagAiApplication {
 
     public static void main(String[] args) {
         SpringApplication.run(KinghyRagAiApplication.class, args);
+        System.out.println("\nKinghyRagAiApplication started\n");
     }
 
 }

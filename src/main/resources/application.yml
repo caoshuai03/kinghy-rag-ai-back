@@ -24,10 +24,10 @@ spring:
       distance-type: COSINE_DISTANCE
       dimensions: 1536
   datasource:
-    username: postgres
-    password: 123456
-    url: jdbc:postgresql://localhost:5432/kinghy_rag
-    driver-class-name: org.postgresql.Driver
+      username: postgres
+      password: admin
+      url: jdbc:postgresql://localhost:5433/postgres
+      driver-class-name: org.postgresql.Driver
 
   data:
     redis:
